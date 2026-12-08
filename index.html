@@ -1,0 +1,313 @@
+
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <meta name="description" content="USR Studio Web - Portafolio personal de desarrollo web y software.">
+
+    <title>USR Studio Web | Desarrollador Web</title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+
+    <link rel="stylesheet" href="styles.css">
+</head>
+
+<body>
+
+    <header class="header">
+        <nav class="navbar container">
+
+            <a href="#inicio" class="logo">
+                USR<span>.</span>
+            </a>
+
+            <button class="menu-toggle" id="menu-toggle"
+                aria-label="Abrir menú" aria-expanded="false">
+                ☰
+            </button>
+
+            <ul class="nav-links" id="nav-links">
+                <li><a href="#inicio">Inicio</a></li>
+                <li><a href="#sobre-mi">Sobre mí</a></li>
+                <li><a href="#habilidades">Habilidades</a></li>
+                <li><a href="#proyectos">Proyectos</a></li>
+                <li><a href="#servicios">Servicios</a></li>
+                <li><a href="#contacto" class="nav-contact">Contacto ↗</a></li>
+            </ul>
+
+        </nav>
+    </header>
+
+    <main>
+
+        <!-- INICIO -->
+        <section id="inicio" class="hero container">
+
+            <div class="hero-content">
+
+                <p class="eyebrow">
+                    <span class="status-dot"></span>
+                    DISPONIBLE PARA NUEVOS PROYECTOS
+                </p>
+
+                <h1>
+                    Construyo experiencias
+                    <span>digitales.</span>
+                </h1>
+
+                <p class="hero-description">
+                    Soy Uziel Silva, desarrollador web independiente.
+                    Me enfoco en crear sitios web modernos,
+                    funcionales y adaptables.
+                </p>
+
+                <div class="hero-buttons">
+                    <a href="#proyectos" class="btn btn-primary">
+                        Explorar proyectos ↗
+                    </a>
+
+                    <a href="#sobre-mi" class="btn btn-secondary">
+                        Conocer más
+                    </a>
+                </div>
+
+                <div class="hero-note">
+                    <span>HTML</span>
+                    <span>CSS</span>
+                    <span>JavaScript</span>
+                    <span>Java</span>
+                </div>
+
+            </div>
+
+            <div class="hero-decoration">
+                <div class="code-card">
+                    <div class="code-header">
+                        <span></span>
+                        <span></span>
+                        <span></span>
+                        <p>developer.js</p>
+                    </div>
+
+                    <pre><code><span class="code-purple">const</span> developer = {
+  name: <span class="code-green">"Uziel Silva"</span>,
+  brand: <span class="code-green">"USR Studio Web"</span>,
+  focus: <span class="code-green">"Web Development"</span>,
+  passion: <span class="code-green">"Programming"</span>
+};
+
+<span class="code-purple">function</span> <span class="code-blue">create</span>() {
+  <span class="code-purple">return</span> <span class="code-green">"Digital experiences"</span>;
+}</code></pre>
+                </div>
+            </div>
+
+        </section>
+
+        <!-- SOBRE MI -->
+        <section id="sobre-mi" class="section container">
+
+            <p class="section-label">01 / SOBRE MÍ</p>
+
+            <h2>Detrás del código hay una idea.</h2>
+
+            <div class="about-content">
+                <p>
+                    Soy Uziel Silva, estudiante de desarrollo de software
+                    y apasionado por la tecnología y la programación.
+
+                    Me interesa crear soluciones digitales mediante
+                    el desarrollo web y la programación.
+                </p>
+
+                <p>
+                    Actualmente estoy fortaleciendo mis conocimientos
+                    en HTML, CSS, JavaScript, Java y bases de datos,
+                    mientras desarrollo proyectos personales y académicos.
+                </p>
+            </div>
+
+        </section>
+
+        <!-- HABILIDADES -->
+        <section id="habilidades" class="section container">
+
+            <p class="section-label">02 / HABILIDADES</p>
+
+            <h2>Tecnologías que utilizo.</h2>
+
+            <div class="skills-grid">
+
+                <article class="skill-card">
+                    <span class="skill-number">01</span>
+                    <h3>HTML5</h3>
+                    <p>Estructura y organización de páginas web.</p>
+                </article>
+
+                <article class="skill-card">
+                    <span class="skill-number">02</span>
+                    <h3>CSS3</h3>
+                    <p>Diseño visual y adaptación responsive.</p>
+                </article>
+
+                <article class="skill-card">
+                    <span class="skill-number">03</span>
+                    <h3>JavaScript</h3>
+                    <p>Interactividad y fundamentos de programación web.</p>
+                </article>
+
+                <article class="skill-card">
+                    <span class="skill-number">04</span>
+                    <h3>Java</h3>
+                    <p>Fundamentos de programación orientada a objetos.</p>
+                </article>
+
+                <article class="skill-card">
+                    <span class="skill-number">05</span>
+                    <h3>SQL</h3>
+                    <p>Fundamentos de bases de datos relacionales.</p>
+                </article>
+
+                <article class="skill-card">
+                    <span class="skill-number">06</span>
+                    <h3>Git & GitHub</h3>
+                    <p>Control de versiones y gestión de proyectos.</p>
+                </article>
+
+            </div>
+
+        </section>
+
+        <!-- PROYECTOS -->
+        <section id="proyectos" class="section container">
+
+            <p class="section-label">03 / PORTAFOLIO</p>
+
+            <h2>Proyectos seleccionados.</h2>
+
+            <p class="section-description">
+                Algunos de mis proyectos personales y académicos.
+            </p>
+
+            <div class="projects-grid">
+
+                <article class="project-card">
+                    <div class="project-preview preview-one">
+                        <span>GAMEBOX</span>
+                    </div>
+
+                    <div class="project-info">
+                        <p class="project-type">PROYECTO ACADÉMICO</p>
+                        <h3>Sistema de gestión de videojuegos</h3>
+                        <p>
+                            Aplicación para administrar videojuegos,
+                            usuarios y bibliotecas personales.
+                        </p>
+                        <div class="tags">
+                            <span>Java</span>
+                            <span>MySQL</span>
+                            <span>POO</span>
+                        </div>
+                    </div>
+                </article>
+
+                <article class="project-card">
+                    <div class="project-preview preview-two">
+                        <span>WEB DESIGN</span>
+                    </div>
+
+                    <div class="project-info">
+                        <p class="project-type">PROYECTO PERSONAL</p>
+                        <h3>Diseño de páginas web</h3>
+                        <p>
+                            Desarrollo de interfaces modernas,
+                            adaptables y enfocadas en el usuario.
+                        </p>
+                        <div class="tags">
+                            <span>HTML</span>
+                            <span>CSS</span>
+                            <span>JavaScript</span>
+                        </div>
+                    </div>
+                </article>
+
+            </div>
+
+            <p class="projects-note">
+                Los proyectos se irán actualizando conforme complete
+                nuevas funcionalidades y publicaciones.
+            </p>
+
+        </section>
+
+        <!-- SERVICIOS -->
+        <section id="servicios" class="section container">
+
+            <p class="section-label">04 / SERVICIOS</p>
+
+            <h2>¿Cómo puedo ayudarte?</h2>
+
+            <div class="services-grid">
+
+                <article class="service-card">
+                    <h3>Desarrollo web</h3>
+                    <p>Creación de páginas web para negocios y proyectos.</p>
+                </article>
+
+                <article class="service-card">
+                    <h3>Landing pages</h3>
+                    <p>Páginas enfocadas en presentar productos o servicios.</p>
+                </article>
+
+                <article class="service-card">
+                    <h3>Mantenimiento web</h3>
+                    <p>Actualización de contenido y corrección de errores.</p>
+                </article>
+
+            </div>
+
+        </section>
+
+        <!-- CONTACTO -->
+        <section id="contacto" class="contact-section container">
+
+            <p class="section-label">05 / CONTACTO</p>
+
+            <h2>¿Tienes una idea?</h2>
+
+            <p>
+                Me gustaría conocer tu proyecto y ayudarte
+                a convertirlo en una solución digital.
+            </p>
+
+            <a href="mailto:TU_CORREO@ejemplo.com"
+               class="btn btn-primary">
+                Hablemos de tu proyecto ↗
+            </a>
+
+            <div class="social-links">
+                <a href="https://github.com/uzimixsilva-jpg"
+                   target="_blank" rel="noopener noreferrer">GitHub ↗</a>
+                <a href="mailto:TU_CORREO@ejemplo.com">Correo ↗</a>
+            </div>
+
+        </section>
+
+    </main>
+
+    <footer class="footer">
+        <div class="container footer-content">
+            <a href="#inicio" class="logo">USR<span>.</span></a>
+            <p>© <span id="year"></span> USR Studio Web.</p>
+            <p>Diseñado y desarrollado por Uziel Silva.</p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+
+</body>
+</html>
