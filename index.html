@@ -9,6 +9,8 @@
 
     <title>USR Studio Web | Desarrollador Web</title>
 
+    <link rel="icon" type="image/jpeg" href="assets/logo.jpeg">
+
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
@@ -21,8 +23,8 @@
     <header class="header">
         <nav class="navbar container">
 
-            <a href="#inicio" class="logo">
-                USR<span>.</span>
+            <a href="#inicio" class="logo" aria-label="USR Studio Web - Inicio">
+                <img src="assets/logo.jpeg" alt="Logo USR Studio Web" class="logo-img">
             </a>
 
             <button class="menu-toggle" id="menu-toggle"
@@ -196,6 +198,32 @@
             <div class="projects-grid">
 
                 <article class="project-card">
+                    <div class="project-preview project-preview-image">
+                        <img src="assets/solutips-preview.png" alt="Vista previa de SoluTips">
+                    </div>
+
+                    <div class="project-info">
+                        <p class="project-type">APLICACIÓN WEB EDUCATIVA</p>
+                        <h3>SoluTips — Laboratorio Clínico</h3>
+                        <p>
+                            Plataforma interactiva para aprender a preparar
+                            soluciones de laboratorio con fórmulas, calculadoras,
+                            procedimientos, ejercicios y minijuego.
+                        </p>
+                        <div class="tags">
+                            <span>HTML</span>
+                            <span>CSS</span>
+                            <span>JavaScript</span>
+                        </div>
+                        <div class="project-links">
+                            <a href="projects/solutips/index.html" target="_blank" rel="noopener noreferrer">
+                                Ver proyecto ↗
+                            </a>
+                        </div>
+                    </div>
+                </article>
+
+                <article class="project-card">
                     <div class="project-preview preview-one">
                         <span>GAMEBOX</span>
                     </div>
@@ -284,15 +312,25 @@
                 a convertirlo en una solución digital.
             </p>
 
-            <a href="mailto:TU_CORREO@ejemplo.com"
-               class="btn btn-primary">
-                Hablemos de tu proyecto ↗
-            </a>
+            <div class="contact-actions">
+                <a href="mailto:uzimixsilva@gmail.com"
+                   class="btn btn-primary">
+                    Hablemos de tu proyecto ↗
+                </a>
+
+                <a href="https://wa.me/525656245868"
+                   target="_blank" rel="noopener noreferrer"
+                   class="btn btn-secondary">
+                    Escribir por WhatsApp ↗
+                </a>
+            </div>
 
             <div class="social-links">
                 <a href="https://github.com/uzimixsilva-jpg"
                    target="_blank" rel="noopener noreferrer">GitHub ↗</a>
-                <a href="mailto:TU_CORREO@ejemplo.com">Correo ↗</a>
+                <a href="mailto:uzimixsilva@gmail.com">uzimixsilva@gmail.com ↗</a>
+                <a href="https://wa.me/525656245868"
+                   target="_blank" rel="noopener noreferrer">WhatsApp: +52 56 5624 5868 ↗</a>
             </div>
 
         </section>
@@ -301,7 +339,9 @@
 
     <footer class="footer">
         <div class="container footer-content">
-            <a href="#inicio" class="logo">USR<span>.</span></a>
+            <a href="#inicio" class="logo" aria-label="USR Studio Web - Inicio">
+                <img src="assets/logo.jpeg" alt="Logo USR Studio Web" class="logo-img">
+            </a>
             <p>© <span id="year"></span> USR Studio Web.</p>
             <p>Diseñado y desarrollado por Uziel Silva.</p>
         </div>

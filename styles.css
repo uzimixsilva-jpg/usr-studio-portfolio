@@ -1,12 +1,13 @@
 
 :root {
-    --background: #090e19;
-    --surface: #111827;
-    --surface-light: #172033;
-    --primary: #38bdf8;
+    --background: #080b0a;
+    --surface: #0f1513;
+    --surface-light: #161f1c;
+    --primary: #10b981;
+    --primary-hover: #34d399;
     --text: #f8fafc;
-    --muted: #94a3b8;
-    --border: #263449;
+    --muted: #9ca3af;
+    --border: #1f2e28;
 }
 
 * {
@@ -43,7 +44,7 @@ a {
     position: sticky;
     top: 0;
     z-index: 100;
-    background: rgba(9, 14, 25, 0.92);
+    background: rgba(8, 11, 10, 0.92);
     backdrop-filter: blur(15px);
     border-bottom: 1px solid var(--border);
 }
@@ -56,13 +57,17 @@ a {
 }
 
 .logo {
-    font-size: 28px;
-    font-weight: 800;
-    letter-spacing: -2px;
+    display: inline-flex;
+    align-items: center;
 }
 
-.logo span {
-    color: var(--primary);
+.logo-img {
+    width: 54px;
+    height: 54px;
+    object-fit: cover;
+    border-radius: 10px;
+    border: 1px solid var(--border);
+    display: block;
 }
 
 .nav-links {
@@ -160,11 +165,11 @@ a {
 
 .btn-primary {
     background: var(--primary);
-    color: #07111d;
+    color: #04130d;
 }
 
 .btn-primary:hover {
-    background: #7dd3fc;
+    background: var(--primary-hover);
     transform: translateY(-3px);
 }
 
@@ -240,7 +245,7 @@ a {
 }
 
 .code-blue {
-    color: #38bdf8;
+    color: var(--primary-hover);
 }
 
 /* SECCIONES */
@@ -316,12 +321,14 @@ a {
 
 .projects-grid {
     display: grid;
-    grid-template-columns: repeat(2, 1fr);
+    grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
     gap: 22px;
     margin-top: 30px;
 }
 
 .project-card {
+    display: flex;
+    flex-direction: column;
     background: var(--surface);
     border: 1px solid var(--border);
     border-radius: 10px;
@@ -338,14 +345,26 @@ a {
     letter-spacing: 3px;
 }
 
+.project-preview-image {
+    background: #f8fafc;
+}
+
+.project-preview-image img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    object-position: top center;
+    display: block;
+}
+
 .preview-one {
-    background: linear-gradient(135deg, #172554, #075985);
-    color: white;
+    background: linear-gradient(135deg, #064e3b, #047857);
+    color: #f8fafc;
 }
 
 .preview-two {
-    background: linear-gradient(135deg, #172033, #334155);
-    color: #7dd3fc;
+    background: linear-gradient(135deg, #111917, #1f2e28);
+    color: var(--primary-hover);
 }
 
 .project-info {
@@ -369,6 +388,24 @@ a {
     margin-top: 18px;
 }
 
+.project-links {
+    margin-top: 18px;
+    padding-top: 14px;
+    border-top: 1px solid var(--border);
+    display: flex;
+    gap: 16px;
+}
+
+.project-links a {
+    color: var(--primary);
+    font-size: 13px;
+    font-weight: 600;
+}
+
+.project-links a:hover {
+    text-decoration: underline;
+}
+
 .projects-note {
     margin-top: 25px;
 }
@@ -387,9 +424,17 @@ a {
     color: var(--muted);
 }
 
+.contact-actions {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 15px;
+}
+
 .social-links {
     display: flex;
     justify-content: center;
+    flex-wrap: wrap;
     gap: 25px;
     margin-top: 35px;
 }
@@ -415,6 +460,11 @@ a {
     justify-content: space-between;
     align-items: center;
     gap: 15px;
+}
+
+.footer .logo-img {
+    width: 44px;
+    height: 44px;
 }
 
 .footer-content p {

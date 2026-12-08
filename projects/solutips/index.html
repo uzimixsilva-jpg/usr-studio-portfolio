@@ -1,0 +1,1728 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>SoluTips | Prepara Soluciones - Laboratorio Clínico</title>
+  <link rel="stylesheet" href="style.css">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@400;500;600;700;800&family=Plus+Jakarta+Sans:wght@400;500;600;700&family=JetBrains+Mono:wght@500;600&display=swap" rel="stylesheet">
+</head>
+<body>
+
+  <!-- Barra de Navegación -->
+  <header class="navbar">
+    <div class="nav-container">
+      <a href="#inicio" class="logo">
+        <span class="logo-icon">🧪</span>
+        <span class="logo-text">Solu<span>Tips</span></span>
+      </a>
+
+      <button class="nav-toggle" id="navToggle" aria-label="Abrir menú">
+        <span></span>
+        <span></span>
+        <span></span>
+      </button>
+
+      <nav class="nav-menu" id="navMenu">
+        <ul>
+          <li><a href="#conceptos" class="nav-link">Conceptos</a></li>
+          <li><a href="#formulas" class="nav-link">Fórmulas</a></li>
+          <li><a href="#procedimiento" class="nav-link">Procedimiento</a></li>
+          <li><a href="#seguridad" class="nav-link">Materiales y Seguridad</a></li>
+          <li><a href="#calculadoras" class="nav-link">Calculadora</a></li>
+          <li><a href="#minijuego" class="nav-link btn-game-pill">🎮 Minijuego</a></li>
+          <li><a href="#ejercicios" class="nav-link btn-nav">Ejercicios</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <!-- Hero Section -->
+  <section class="hero" id="inicio">
+    <div class="hero-content">
+      <div class="badge">Laboratorio Clínico • Materia: Prepara Soluciones</div>
+      <h1>Aprende a preparar soluciones de forma <span>sencilla, práctica y visual</span></h1>
+      <p>
+        Diseñado para estudiantes que buscan dominar los cálculos, fórmulas y procedimientos de laboratorio sin complicaciones. ¡Haz tus cálculos con total seguridad!
+      </p>
+      <div class="hero-actions">
+        <a href="#minijuego" class="btn btn-game">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="10"/><path d="m10 15 5-3-5-3v6Z"/></svg>
+          🎮 Desafío Minijuego
+        </a>
+        <a href="#calculadoras" class="btn btn-primary">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="4" y="2" width="16" height="20" rx="2"/><line x1="8" y1="6" x2="16" y2="6"/><line x1="16" y1="14" x2="16" y2="18"/><path d="M16 10h.01"/><path d="M12 10h.01"/><path d="M8 10h.01"/><path d="M12 14h.01"/><path d="M8 14h.01"/><path d="M12 18h.01"/><path d="M8 18h.01"/></svg>
+          Calculadoras
+        </a>
+        <a href="#formulas" class="btn btn-secondary">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20"/><path d="M6.5 2H20v20H6.5A2.5 2.5 0 0 1 4 19.5v-15A2.5 2.5 0 0 1 6.5 2z"/></svg>
+          Fórmulas
+        </a>
+      </div>
+      <div class="hero-quote">
+        💡 <em>"Convertir las dificultades de aprender Prepara Soluciones en oportunidades para ser mejores laboratoristas clínicos."</em>
+      </div>
+    </div>
+  </section>
+
+  <main class="main-content">
+
+    <!-- SECCIÓN 1: CONCEPTOS BÁSICOS -->
+    <section class="section" id="conceptos">
+      <div class="section-header">
+        <span class="section-num">01</span>
+        <h2>Conceptos Básicos</h2>
+        <p>Los cimientos teóricos que todo laboratorista clínico debe dominar.</p>
+      </div>
+
+      <div class="cards-grid">
+        <div class="card card-accent">
+          <div class="card-icon">⚗️</div>
+          <h3>Solución y Disolución</h3>
+          <p>Es una <strong>mezcla homogénea</strong> formada por uno o varios solutos disueltos en un disolvente.</p>
+          <div class="example-box">
+            <span class="tag">Ejemplo</span>
+            <span>Agua con sal completamente disuelta.</span>
+          </div>
+        </div>
+
+        <div class="card">
+          <div class="card-icon">🧂</div>
+          <h3>Soluto</h3>
+          <p>Es la sustancia que <strong>se disuelve</strong> en el disolvente y suele encontrarse en <strong>menor cantidad</strong>.</p>
+          <div class="example-box">
+            <span class="tag">Ejemplo</span>
+            <span>La sal (NaCl) en el agua.</span>
+          </div>
+        </div>
+
+        <div class="card">
+          <div class="card-icon">💧</div>
+          <h3>Disolvente</h3>
+          <p>Es el medio en el que se disuelve el soluto y generalmente se encuentra en <strong>mayor cantidad</strong>.</p>
+          <div class="example-box">
+            <span class="tag">Ejemplo</span>
+            <span>El agua destilada en una solución salina.</span>
+          </div>
+        </div>
+
+        <div class="card">
+          <div class="card-icon">🎯</div>
+          <h3>Concentración</h3>
+          <p>Indica la cantidad exacta de soluto presente en una determinada cantidad de solución o solvente.</p>
+          <div class="example-box">
+            <span class="tag">Ejemplo</span>
+            <span>Una solución al 10% de cloruro de sodio.</span>
+          </div>
+        </div>
+
+        <div class="card">
+          <div class="card-icon">🌡️</div>
+          <h3>Solubilidad</h3>
+          <p>Capacidad de un soluto para disolverse en un solvente a una temperatura y presión dadas.</p>
+          <div class="example-box">
+            <span class="tag">Ejemplo</span>
+            <span>El azúcar se disuelve más rápido y en mayor cantidad en agua caliente.</span>
+          </div>
+        </div>
+
+        <div class="card">
+          <div class="card-icon">📏</div>
+          <h3>Unidades de Concentración</h3>
+          <p>Formas cuantitativas de expresar la proporción de soluto y disolvente: <strong>físicas</strong> (% m/v, % m/m, % v/v, ppm) y <strong>químicas</strong> (Molaridad, Molalidad, Normalidad, Osmolaridad).</p>
+          <div class="example-box">
+            <span class="tag">Molaridad</span>
+            <span>Moles de soluto por cada Litro de solución (mol/L).</span>
+          </div>
+        </div>
+
+        <div class="card">
+          <div class="card-icon">🔄</div>
+          <h3>Dilución</h3>
+          <p>Proceso de <strong>disminuir la concentración</strong> agregando más disolvente. La cantidad absoluta de soluto no cambia.</p>
+          <div class="example-box">
+            <span class="tag">Principio</span>
+            <span>El soluto inicial = soluto final (C₁V₁ = C₂V₂).</span>
+          </div>
+        </div>
+      </div>
+
+      <!-- Tipos de Soluciones Visual -->
+      <div class="interactive-panel">
+        <h3>Tipos de Soluciones según la Saturación</h3>
+        <p class="subtitle">Haz clic en cada tipo para ver su comportamiento visual:</p>
+        
+        <div class="saturation-tabs" id="saturationTabs">
+          <button class="sat-tab active" data-type="diluida">Diluida</button>
+          <button class="sat-tab" data-type="concentrada">Concentrada</button>
+          <button class="sat-tab" data-type="saturada">Saturada</button>
+          <button class="sat-tab" data-type="sobresaturada">Sobresaturada</button>
+        </div>
+
+        <div class="saturation-display" id="satDisplay">
+          <div class="beaker-container">
+            <div class="beaker">
+              <div class="liquid" id="beakerLiquid">
+                <div class="particles" id="beakerParticles"></div>
+              </div>
+              <div class="precipitate" id="beakerPrecipitate"></div>
+            </div>
+          </div>
+          <div class="sat-info" id="satInfo">
+            <h4 id="satTitle">Solución Diluida</h4>
+            <p id="satDesc">Contiene una pequeña cantidad de soluto en relación con la cantidad que podría disolver.</p>
+            <div class="badge-status" id="satBadge">Soluto muy bajo • Completamente disuelto</div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- SECCIÓN 2: FÓRMULAS Y CÁLCULOS -->
+    <section class="section bg-alt" id="formulas">
+      <div class="section-header">
+        <span class="section-num">02</span>
+        <h2>Fórmulas y Cálculos</h2>
+        <p>Las fórmulas fundamentales explicadas para que entiendas cada variable.</p>
+      </div>
+
+      <div class="formulas-grid">
+        <!-- % m/v -->
+        <div class="formula-card">
+          <div class="formula-head">
+            <span class="f-badge">Porcentual</span>
+            <h3>Porcentaje Masa/Volumen (% m/v)</h3>
+          </div>
+          <div class="math-box">
+            <span class="formula-main">% m/v = <span class="fraction"><span class="top">g de soluto</span><span class="bottom">mL de solución</span></span> × 100</span>
+          </div>
+          <div class="variables-list">
+            <div><strong>% m/v:</strong> Porcentaje masa/volumen</div>
+            <div><strong>g de soluto:</strong> Gramos pesados de soluto</div>
+            <div><strong>mL de solución:</strong> Volumen final en mililitros</div>
+          </div>
+        </div>
+
+        <!-- Molaridad -->
+        <div class="formula-card">
+          <div class="formula-head">
+            <span class="f-badge">Química</span>
+            <h3>Molaridad (M)</h3>
+          </div>
+          <div class="math-box">
+            <span class="formula-main">M = <span class="fraction"><span class="top">moles de soluto</span><span class="bottom">L de solución</span></span> = <span class="fraction"><span class="top">g de soluto</span><span class="bottom">PM × L de solución</span></span></span>
+          </div>
+          <div class="variables-list">
+            <div><strong>M:</strong> Molaridad (mol/L)</div>
+            <div><strong>moles:</strong> Gramos de soluto ÷ Peso Molecular (PM)</div>
+            <div><strong>L:</strong> Litros totales de la solución</div>
+          </div>
+        </div>
+
+        <!-- Molalidad -->
+        <div class="formula-card">
+          <div class="formula-head">
+            <span class="f-badge">Química</span>
+            <h3>Molalidad (m)</h3>
+          </div>
+          <div class="math-box">
+            <span class="formula-main">m = <span class="fraction"><span class="top">moles de soluto</span><span class="bottom">kg de disolvente</span></span></span>
+          </div>
+          <div class="variables-list">
+            <div><strong>m:</strong> Molalidad (mol/kg)</div>
+            <div><strong>moles:</strong> Gramos de soluto ÷ PM</div>
+            <div><strong>kg disolvente:</strong> Kilogramos del disolvente (agua)</div>
+          </div>
+        </div>
+
+        <!-- Dilución -->
+        <div class="formula-card">
+          <div class="formula-head">
+            <span class="f-badge">Dilución</span>
+            <h3>Fórmula de Dilución</h3>
+          </div>
+          <div class="math-box">
+            <span class="formula-main">C₁ · V₁ = C₂ · V₂</span>
+          </div>
+          <div class="variables-list">
+            <div><strong>C₁ / C₂:</strong> Concentración inicial / final</div>
+            <div><strong>V₁ / V₂:</strong> Volumen inicial (alícuota) / Volumen final</div>
+            <div><em>Nota:</em> Mantén siempre las mismas unidades en ambos lados.</div>
+          </div>
+        </div>
+
+        <!-- PPM -->
+        <div class="formula-card">
+          <div class="formula-head">
+            <span class="f-badge">Trazas</span>
+            <h3>Partes por Millón (ppm)</h3>
+          </div>
+          <div class="math-box">
+            <span class="formula-main">ppm = <span class="fraction"><span class="top">mg de soluto</span><span class="bottom">L de solución</span></span> ó <span class="fraction"><span class="top">mg de soluto</span><span class="bottom">kg de solución</span></span></span>
+          </div>
+          <div class="variables-list">
+            <div><strong>ppm:</strong> Se utiliza para concentraciones muy bajas.</div>
+            <div><strong>1 ppm:</strong> Equivale a 1 mg de soluto en 1 Litro de agua.</div>
+          </div>
+        </div>
+
+        <!-- Relación % y M -->
+        <div class="formula-card highlight">
+          <div class="formula-head">
+            <span class="f-badge special">Fórmula Rápida</span>
+            <h3>Relación entre % y Molaridad</h3>
+          </div>
+          <div class="math-box">
+            <span class="formula-main">M = <span class="fraction"><span class="top">(% m/v) × 10</span><span class="bottom">PM</span></span></span>
+          </div>
+          <div class="variables-list">
+            <div><strong>¡Súper útil en exámenes!</strong> Convierte directamente de porcentaje masa/volumen a Molaridad conociendo únicamente el Peso Molecular.</div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Consejos Clave -->
+      <div class="tips-box">
+        <div class="tips-icon">✨</div>
+        <div class="tips-content">
+          <h4>Reglas de Oro del Laboratorista</h4>
+          <ul>
+            <li><strong>Verifica unidades:</strong> Asegúrate de convertir <em>mL a L</em> (÷ 1000) y <em>g a kg</em> (÷ 1000) según la fórmula.</li>
+            <li><strong>Calcula bien el Peso Molecular (PM):</strong> Suma las masas atómicas exactas de la tabla periódica.</li>
+            <li><strong>Revisa el tipo de porcentaje:</strong> Identifica con claridad si te piden <em>% m/v</em>, <em>% m/m</em> o <em>% v/v</em>.</li>
+            <li><strong>En diluciones:</strong> El volumen de disolvente a agregar es <em>V<sub>agregado</sub> = V₂ - V₁</em>.</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <!-- SECCIÓN 3: PROCEDIMIENTO EN EL LABORATORIO -->
+    <section class="section" id="procedimiento">
+      <div class="section-header">
+        <span class="section-num">03</span>
+        <h2>Procedimiento en el Laboratorio</h2>
+        <p>Los 6 pasos secuenciales para preparar cualquier solución de manera profesional.</p>
+      </div>
+
+      <div class="timeline">
+        <div class="timeline-step">
+          <div class="step-marker">1</div>
+          <div class="step-card">
+            <h4>1. Calcula y Planifica</h4>
+            <p>Determina la concentración deseada (%, M, m) y el volumen total. Realiza los cálculos matemáticos para conocer la masa exacta de soluto o volumen a medir.</p>
+            <div class="step-tip">💡 Consejo: Siempre verifica tus números antes de ir a la mesa de pesaje.</div>
+          </div>
+        </div>
+
+        <div class="timeline-step">
+          <div class="step-marker">2</div>
+          <div class="step-card">
+            <h4>2. Mide el Soluto</h4>
+            <p>Pesa en balanza analítica usando un vidrio de reloj o vaso de precipitados limpio y seco (tarando la balanza). Si es líquido, mide con pipeta volumétrica.</p>
+            <div class="step-tip">⚖️ Cuidado: No derrames reactivo sobre el platillo de la balanza.</div>
+          </div>
+        </div>
+
+        <div class="timeline-step">
+          <div class="step-marker">3</div>
+          <div class="step-card">
+            <h4>3. Prepara el Disolvente</h4>
+            <p>Utiliza disolvente adecuado (por lo general agua destilada o desionizada). Asegúrate de que los recipientes y el agua no tengan impurezas.</p>
+          </div>
+        </div>
+
+        <div class="timeline-step">
+          <div class="step-marker">4</div>
+          <div class="step-card">
+            <h4>4. Disuelve Previamente</h4>
+            <p>Transfiere el soluto a un vaso de precipitados y añade una porción de agua destilada (aproximadamente la mitad del volumen final). Disuelve con varilla de vidrio hasta que la mezcla sea homogénea.</p>
+            <div class="step-tip">⚠️ Importante: NUNCA disuelvas el soluto sólido directamente dentro del matraz aforado.</div>
+          </div>
+        </div>
+
+        <div class="timeline-step">
+          <div class="step-marker">5</div>
+          <div class="step-card">
+            <h4>5. Transfiere y Afora</h4>
+            <p>Transfiere la solución al matraz volumétrico con ayuda de un embudo. Enjuaga el vaso con un poco de agua destilada y viértela al matraz. Luego agrega agua gota a gota con pipeta pasteur hasta el aforo (menisco sobre la línea).</p>
+          </div>
+        </div>
+
+        <div class="timeline-step">
+          <div class="step-marker">6</div>
+          <div class="step-card">
+            <h4>6. Homogeneiza y Etiqueta</h4>
+            <p>Tapa el matraz e inviértelo suavemente varias veces para homogenizar. Guarda en frasco limpio y coloca inmediatamente la etiqueta correspondiente.</p>
+          </div>
+        </div>
+      </div>
+
+      <!-- Simulador de Etiqueta -->
+      <div class="label-generator">
+        <div class="generator-info">
+          <h3>Generador de Etiqueta de Reactivo</h3>
+          <p>Toda solución en el laboratorio debe estar debidamente identificada. Llena los datos y mira cómo debe verse tu etiqueta reglamentaria:</p>
+          
+          <form id="labelForm" class="label-form">
+            <div class="form-group">
+              <label>Nombre de la solución / reactivo:</label>
+              <input type="text" id="lblSubstance" value="NaCl (Cloruro de Sodio)" placeholder="Ej. NaOH 0.1 M">
+            </div>
+            <div class="form-row">
+              <div class="form-group">
+                <label>Concentración:</label>
+                <input type="text" id="lblConc" value="5% m/v" placeholder="Ej. 0.5 M">
+              </div>
+              <div class="form-group">
+                <label>Volumen preparado:</label>
+                <input type="text" id="lblVol" value="250 mL" placeholder="Ej. 500 mL">
+              </div>
+            </div>
+            <div class="form-row">
+              <div class="form-group">
+                <label>Fecha de preparación:</label>
+                <input type="date" id="lblDate">
+              </div>
+              <div class="form-group">
+                <label>Responsable (tu nombre):</label>
+                <input type="text" id="lblUser" value="Estudiante Lab." placeholder="Tu nombre">
+              </div>
+            </div>
+          </form>
+        </div>
+
+        <div class="label-preview-wrapper">
+          <div class="reagent-label" id="reagentLabel">
+            <div class="lab-badge">LABORATORIO CLÍNICO</div>
+            <div class="label-title" id="previewSubstance">NaCl (Cloruro de Sodio)</div>
+            <div class="label-grid">
+              <div><strong>Concentración:</strong> <span id="previewConc">5% m/v</span></div>
+              <div><strong>Volumen:</strong> <span id="previewVol">250 mL</span></div>
+              <div><strong>Fecha:</strong> <span id="previewDate">--/--/----</span></div>
+              <div><strong>Elaboró:</strong> <span id="previewUser">Estudiante Lab.</span></div>
+            </div>
+            <div class="label-warning">⚠️ Reactivo de uso exclusivo en laboratorio</div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- SECCIÓN 4: MATERIALES Y SEGURIDAD -->
+    <section class="section bg-alt" id="seguridad">
+      <div class="section-header">
+        <span class="section-num">04</span>
+        <h2>Materiales y Seguridad</h2>
+        <p>Herramientas indispensables y normativas para un laboratorio seguro y responsable.</p>
+      </div>
+
+      <!-- Categorías de Materiales -->
+      <h3 class="subsection-title">Clasificación de Material de Laboratorio</h3>
+      <div class="materials-grid">
+        <div class="mat-card">
+          <div class="mat-header">
+            <span class="mat-icon">🧪</span>
+            <h4>Material Volumétrico</h4>
+          </div>
+          <p class="mat-note">Mide volúmenes con alta exactitud (no calentar jamás).</p>
+          <ul>
+            <li><strong>Matraz aforado:</strong> Para preparar soluciones a volumen exacto.</li>
+            <li><strong>Pipeta volumétrica:</strong> Mide un volumen fijo con máxima precisión.</li>
+            <li><strong>Probeta:</strong> Medición rápida de volúmenes aproximados.</li>
+            <li><strong>Bureta:</strong> Para valoraciones y titulaciones.</li>
+          </ul>
+        </div>
+
+        <div class="mat-card">
+          <div class="mat-header">
+            <span class="mat-icon">⚖️</span>
+            <h4>Medición y Pesaje</h4>
+          </div>
+          <p class="mat-note">Para cuantificar y manipular el soluto.</p>
+          <ul>
+            <li><strong>Balanza analítica:</strong> Precisión hasta 0.0001 g.</li>
+            <li><strong>Vidrio de reloj:</strong> Superficie para pesar sólidos.</li>
+            <li><strong>Espátula:</strong> Transferencia de solutos sólidos.</li>
+            <li><strong>Vaso de precipitados:</strong> Disolución inicial y mezclas.</li>
+          </ul>
+        </div>
+
+        <div class="mat-card">
+          <div class="mat-header">
+            <span class="mat-icon">🫙</span>
+            <h4>Contención y Almacenamiento</h4>
+          </div>
+          <p class="mat-note">Para resguardar soluciones preparadas.</p>
+          <ul>
+            <li><strong>Frascos para reactivos:</strong> Almacenamiento estándar.</li>
+            <li><strong>Frascos ámbar:</strong> Protegen sustancias fotosensibles de la luz.</li>
+            <li><strong>Etiquetas de seguridad:</strong> Identificación obligatoria.</li>
+          </ul>
+        </div>
+
+        <div class="mat-card">
+          <div class="mat-header">
+            <span class="mat-icon">🧲</span>
+            <h4>Equipo Complementario</h4>
+          </div>
+          <p class="mat-note">Auxiliares en el proceso.</p>
+          <ul>
+            <li><strong>Agitador magnético:</strong> Mezcla constante y uniforme.</li>
+            <li><strong>Termómetro:</strong> Monitoreo de temperatura.</li>
+            <li><strong>Embudo y papel filtro:</strong> Para transferencias y filtrado.</li>
+            <li><strong>Piseta:</strong> Para dispensar agua destilada.</li>
+          </ul>
+        </div>
+      </div>
+
+      <!-- Seguridad y Normativa -->
+      <div class="safety-wrapper">
+        <div class="epp-card">
+          <h3>Equipo de Protección Personal (EPP)</h3>
+          <p>Tu primera línea de defensa en el laboratorio:</p>
+          <div class="epp-grid">
+            <div class="epp-item">
+              <span class="epp-icon">🥼</span>
+              <div>
+                <strong>Bata de laboratorio</strong>
+                <small>100% algodón, abotonada y manga larga.</small>
+              </div>
+            </div>
+            <div class="epp-item">
+              <span class="epp-icon">🧤</span>
+              <div>
+                <strong>Guantes de nitrilo</strong>
+                <small>Protección contra corrosivos y tóxicos.</small>
+              </div>
+            </div>
+            <div class="epp-item">
+              <span class="epp-icon">🥽</span>
+              <div>
+                <strong>Lentes de seguridad</strong>
+                <small>Protegen contra salpicaduras químicas.</small>
+              </div>
+            </div>
+            <div class="epp-item">
+              <span class="epp-icon">😷</span>
+              <div>
+                <strong>Cubrebocas</strong>
+                <small>Evita inhalación de vapores y polvos.</small>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- NOM-026-STPS-2008 -->
+        <div class="nom-card">
+          <h3>Señales y Colores de Seguridad (NOM-026-STPS-2008)</h3>
+          <p>Código oficial de señalización:</p>
+          <div class="color-codes">
+            <div class="color-badge color-red">
+              <div class="circle"></div>
+              <div>
+                <strong>Rojo — Prohibición</strong>
+                <small>No pasar, no comer, no pipetear con la boca.</small>
+              </div>
+            </div>
+            <div class="color-badge color-yellow">
+              <div class="circle"></div>
+              <div>
+                <strong>Amarillo — Advertencia</strong>
+                <small>Riesgo químico, reactivos corrosivos, inflamables.</small>
+              </div>
+            </div>
+            <div class="color-badge color-blue">
+              <div class="circle"></div>
+              <div>
+                <strong>Azul — Obligación</strong>
+                <small>Uso obligatorio de EPP (bata, gafas, guantes).</small>
+              </div>
+            </div>
+            <div class="color-badge color-green">
+              <div class="circle"></div>
+              <div>
+                <strong>Verde — Información / Emergencia</strong>
+                <small>Lavaojos, regadera de emergencia, botiquín.</small>
+              </div>
+            </div>
+          </div>
+
+          <div class="waste-management">
+            <h4>Manejo de Residuos:</h4>
+            <p>Separa los residuos según su naturaleza: <strong>químicos</strong> (ácidos, bases, solventes), <strong>biológicos</strong> y <strong>punzocortantes</strong> (recipiente rígido rojo). ¡Nunca los mezcles ni los tires directo a la tarja!</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- SECCIÓN 5: CALCULADORAS INTERACTIVAS -->
+    <section class="section" id="calculadoras">
+      <div class="section-header">
+        <span class="section-num">05</span>
+        <h2>Calculadoras Interactivas</h2>
+        <p>Introduce tus datos y obtén no solo el resultado final, sino también el procedimiento paso a paso.</p>
+      </div>
+
+      <div class="calc-tabs" id="calcTabs">
+        <button class="c-tab active" data-calc="porcentual">% Masa/Volumen</button>
+        <button class="c-tab" data-calc="molaridad">Molaridad (M)</button>
+        <button class="c-tab" data-calc="dilucion">Dilución (C₁V₁ = C₂V₂)</button>
+        <button class="c-tab" data-calc="ppm">Partes por Millón (ppm)</button>
+      </div>
+
+      <div class="calc-box-container">
+        <!-- Calc 1: Porcentual -->
+        <div class="calc-panel active" id="calc-porcentual">
+          <div class="calc-body">
+            <div class="calc-inputs">
+              <h3>Calcular gramos de soluto a partir de % m/v</h3>
+              <div class="form-group">
+                <label>Concentración deseada (% m/v):</label>
+                <div class="input-unit">
+                  <input type="number" id="inputPct" value="5" step="any">
+                  <span>%</span>
+                </div>
+              </div>
+              <div class="form-group">
+                <label>Volumen a preparar (mL):</label>
+                <div class="input-unit">
+                  <input type="number" id="inputVolPct" value="500" step="any">
+                  <span>mL</span>
+                </div>
+              </div>
+              <button class="btn btn-primary" onclick="calcularPorcentual()">Calcular Soluto</button>
+            </div>
+            <div class="calc-result" id="resPorcentual">
+              <!-- Renderizado dinámicamente con desglose paso a paso -->
+            </div>
+          </div>
+        </div>
+
+        <!-- Calc 2: Molaridad -->
+        <div class="calc-panel" id="calc-molaridad">
+          <div class="calc-body">
+            <div class="calc-inputs">
+              <h3>Calcular Molaridad o masa de reactivo</h3>
+              <div class="form-group">
+                <label>Modo de cálculo:</label>
+                <select id="molMode" onchange="toggleMolMode()">
+                  <option value="masa">Quiero saber cuántos gramos (g) necesito pesar</option>
+                  <option value="molaridad">Quiero saber qué Molaridad (M) obtuve</option>
+                </select>
+              </div>
+              <div class="form-group" id="groupMolTarget">
+                <label>Molaridad deseada (mol/L):</label>
+                <div class="input-unit">
+                  <input type="number" id="inputM" value="0.5" step="any">
+                  <span>M</span>
+                </div>
+              </div>
+              <div class="form-group" id="groupGrams" style="display:none;">
+                <label>Gramos de soluto disueltos (g):</label>
+                <div class="input-unit">
+                  <input type="number" id="inputGrams" value="6.3" step="any">
+                  <span>g</span>
+                </div>
+              </div>
+              <div class="form-group">
+                <label>Volumen final de la solución:</label>
+                <div class="input-unit">
+                  <input type="number" id="inputVolMol" value="500" step="any">
+                  <select id="unitVolMol">
+                    <option value="mL">mL</option>
+                    <option value="L">Litros</option>
+                  </select>
+                </div>
+              </div>
+              <div class="form-group">
+                <label>Peso Molecular del soluto (g/mol):</label>
+                <div class="input-unit">
+                  <input type="number" id="inputPM" value="58.44" step="any">
+                  <span>g/mol</span>
+                </div>
+                <small class="helper-text">Ejemplos: NaCl = 58.44 | NaOH = 40.00 | Glucosa = 180.16</small>
+              </div>
+              <button class="btn btn-primary" onclick="calcularMolaridad()">Calcular</button>
+            </div>
+            <div class="calc-result" id="resMolaridad">
+              <!-- Renderizado dinámicamente con desglose paso a paso -->
+            </div>
+          </div>
+        </div>
+
+        <!-- Calc 3: Dilución -->
+        <div class="calc-panel" id="calc-dilucion">
+          <div class="calc-body">
+            <div class="calc-inputs">
+              <h3>Fórmula de Dilución: C₁ · V₁ = C₂ · V₂</h3>
+              <p class="helper-text">Despeja la alícuota inicial (V₁) requerida para preparar una solución más diluida.</p>
+              <div class="form-row">
+                <div class="form-group">
+                  <label>Concentración inicial (C₁):</label>
+                  <input type="number" id="inputC1" value="10" step="any">
+                </div>
+                <div class="form-group">
+                  <label>Concentración final deseada (C₂):</label>
+                  <input type="number" id="inputC2" value="2" step="any">
+                </div>
+              </div>
+              <div class="form-group">
+                <label>Volumen final deseado (V₂):</label>
+                <div class="input-unit">
+                  <input type="number" id="inputV2" value="100" step="any">
+                  <span>mL</span>
+                </div>
+              </div>
+              <button class="btn btn-primary" onclick="calcularDilucion()">Calcular Alícuota V₁</button>
+            </div>
+            <div class="calc-result" id="resDilucion">
+              <!-- Renderizado dinámicamente con desglose paso a paso -->
+            </div>
+          </div>
+        </div>
+
+        <!-- Calc 4: PPM -->
+        <div class="calc-panel" id="calc-ppm">
+          <div class="calc-body">
+            <div class="calc-inputs">
+              <h3>Calcular mg para soluciones en ppm</h3>
+              <div class="form-group">
+                <label>Concentración en ppm deseada:</label>
+                <div class="input-unit">
+                  <input type="number" id="inputPPM" value="50" step="any">
+                  <span>ppm (mg/L)</span>
+                </div>
+              </div>
+              <div class="form-group">
+                <label>Volumen de solución (Litros):</label>
+                <div class="input-unit">
+                  <input type="number" id="inputVolPPM" value="1" step="any">
+                  <span>Litros</span>
+                </div>
+              </div>
+              <button class="btn btn-primary" onclick="calcularPPM()">Calcular Miligramos</button>
+            </div>
+            <div class="calc-result" id="resPPM">
+              <!-- Renderizado dinámicamente con desglose paso a paso -->
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- SECCIÓN: MINIJUEGO DE APRENDIZAJE -->
+    <section class="section bg-game" id="minijuego">
+      <div class="section-header">
+        <span class="section-badge-game">🎮 Gamificación y Práctica</span>
+        <h2>Desafío SoluTips: Laboratorio Interactivo</h2>
+        <p>Pon a prueba tus conocimientos sobre conceptos químicos, seguridad en el laboratorio y preparación de soluciones.</p>
+      </div>
+
+      <!-- Selector de Modos de Juego -->
+      <div class="game-mode-tabs" id="gameModeTabs">
+        <button class="g-tab active" data-mode="trivia" id="tabTrivia">
+          <span class="g-tab-icon">🏆</span>
+          <span class="g-tab-text">Modo 1: Trivia de Laboratorio</span>
+        </button>
+        <button class="g-tab" data-mode="secuencia" id="tabSecuencia">
+          <span class="g-tab-icon">🧪</span>
+          <span class="g-tab-text">Modo 2: El Reto del Aforo (Ordena los Pasos)</span>
+        </button>
+      </div>
+
+      <!-- CONTENEDOR MODO 1: TRIVIA -->
+      <div class="game-container" id="gameTrivia">
+        <div class="game-card">
+          <!-- Barra Superior del Juego -->
+          <div class="game-top-bar">
+            <div class="game-stat">
+              <span class="stat-label">Pregunta</span>
+              <span class="stat-value" id="triviaProgress">1 / 10</span>
+            </div>
+            <div class="game-stat">
+              <span class="stat-label">Puntaje</span>
+              <span class="stat-value highlight" id="triviaScore">0 pts</span>
+            </div>
+            <div class="game-stat">
+              <span class="stat-label">Racha</span>
+              <span class="stat-value streak" id="triviaStreak">🔥 x0</span>
+            </div>
+            <button class="game-sound-btn" id="soundToggle" title="Activar/Silenciar sonido">
+              <span id="soundIcon">🔊</span>
+            </button>
+          </div>
+
+          <!-- Barra de Progreso Visual -->
+          <div class="game-progress-track">
+            <div class="game-progress-bar" id="triviaProgressBar" style="width: 10%;"></div>
+          </div>
+
+          <!-- Área de la Pregunta -->
+          <div class="game-question-area" id="triviaQuestionArea">
+            <div class="question-category" id="triviaCategory">Categoría: Conceptos Básicos</div>
+            <h3 class="question-text" id="triviaQuestionText">Cargando pregunta...</h3>
+            
+            <div class="options-grid" id="triviaOptionsGrid">
+              <!-- Las 4 opciones se inyectan dinámicamente -->
+            </div>
+
+            <!-- Caja de Explicación Inmediata tras responder -->
+            <div class="feedback-box" id="triviaFeedbackBox" style="display: none;">
+              <div class="feedback-header">
+                <span class="feedback-icon" id="feedbackIcon">💡</span>
+                <span class="feedback-title" id="feedbackTitle">Explicación Química:</span>
+              </div>
+              <p class="feedback-text" id="feedbackText">Explicación didáctica del resultado...</p>
+              <button class="btn btn-primary btn-next-question" id="btnNextQuestion">Siguiente Pregunta ➔</button>
+            </div>
+          </div>
+
+          <!-- Pantalla de Resultados Finales de Trivia -->
+          <div class="game-end-screen" id="triviaEndScreen" style="display: none;">
+            <div class="trophy-animation">🏆</div>
+            <h3 id="triviaEndTitle">¡Desafío Completado!</h3>
+            <p class="final-score-text">Obtuviste <strong id="finalScoreVal">0</strong> de 1,000 puntos posibles.</p>
+            
+            <div class="medal-badge" id="triviaMedalBadge">
+              <span class="medal-icon" id="medalIcon">🥇</span>
+              <div>
+                <strong id="medalTitle">Químico Clínico Experto</strong>
+                <small id="medalDesc">¡Dominas a la perfección todos los conceptos y cálculos!</small>
+              </div>
+            </div>
+
+            <div class="end-actions">
+              <button class="btn btn-primary" id="btnRestartTrivia">🔄 Volver a Jugar</button>
+              <button class="btn btn-secondary" id="btnGoToSecuencia">🧪 Jugar "El Reto del Aforo"</button>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- CONTENEDOR MODO 2: SECUENCIA DE PASOS -->
+      <div class="game-container" id="gameSecuencia" style="display: none;">
+        <div class="game-card">
+          <div class="secuencia-intro">
+            <div class="secuencia-icon">⚗️</div>
+            <div>
+              <h3>El Reto del Aforo: Ordena el Procedimiento</h3>
+              <p>Haz clic en las tarjetas de la izquierda en el orden correcto para preparar una solución en el laboratorio clínico sin cometer errores de técnica o seguridad.</p>
+            </div>
+          </div>
+
+          <div class="secuencia-board">
+            <!-- Columna de Pasos Disponibles (Desordenados) -->
+            <div class="secuencia-pool">
+              <div class="pool-header">
+                <h4>1. Tarjetas Disponibles:</h4>
+                <small>Haz clic en la tarjeta que debe ir primero</small>
+              </div>
+              <div class="steps-pool-list" id="stepsPool">
+                <!-- Se inyectan desordenados -->
+              </div>
+            </div>
+
+            <!-- Columna de Secuencia Armada -->
+            <div class="secuencia-target">
+              <div class="target-header">
+                <h4>2. Tu Secuencia de Laboratorio:</h4>
+                <button class="btn-sm-reset" id="btnResetSecuencia">🔄 Reiniciar</button>
+              </div>
+              <div class="target-slots-list" id="targetSlots">
+                <!-- 6 slots numerados -->
+              </div>
+            </div>
+          </div>
+
+          <!-- Feedback de la Secuencia -->
+          <div class="secuencia-feedback" id="secuenciaFeedback" style="display: none;">
+            <div class="feedback-alert" id="secuenciaAlert">
+              <!-- Mensaje de éxito o error -->
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- SECCIÓN 6: BANCO DE EJERCICIOS DEL COMPENDIO -->
+    <section class="section bg-alt" id="ejercicios">
+      <div class="section-header">
+        <span class="section-num">06</span>
+        <h2>Ejercicios Resueltos y Práctica</h2>
+        <p>Los problemas clásicos del compendio explicados paso a paso con su resolución.</p>
+      </div>
+
+      <div class="accordion" id="exercisesAccordion">
+        
+        <!-- Ejercicio 1 -->
+        <div class="accordion-item">
+          <button class="accordion-header">
+            <span><strong>Ejercicio 1:</strong> Preparación de Solución al 5% (m/v) de NaCl</span>
+            <span class="accordion-arrow">▼</span>
+          </button>
+          <div class="accordion-content">
+            <div class="ex-solution-flow">
+              <!-- Enunciado -->
+              <div class="ex-problem-card">
+                <div class="ex-problem-header">
+                  <span class="ex-icon">📌</span>
+                  <span class="ex-problem-label">Enunciado del Problema</span>
+                </div>
+                <p class="ex-problem-text">¿Cuántos gramos de NaCl se necesitan para preparar 250 mL de una solución al 5% (m/v)?</p>
+              </div>
+
+              <!-- Pasos -->
+              <div class="ex-steps-grid">
+                <!-- 1. Identificar datos -->
+                <div class="ex-step-box step-datos">
+                  <div class="ex-step-badge">
+                    <span class="badge-num">1</span>
+                    <span class="badge-text">Identificar Datos</span>
+                  </div>
+                  <div class="ex-chips-wrap">
+                    <div class="data-chip">
+                      <span class="chip-name">Concentración (% m/v)</span>
+                      <span class="chip-value">5 %</span>
+                    </div>
+                    <div class="data-chip">
+                      <span class="chip-name">Volumen (V)</span>
+                      <span class="chip-value">250 mL</span>
+                    </div>
+                    <div class="data-chip">
+                      <span class="chip-name">Soluto</span>
+                      <span class="chip-value">NaCl (Sal común)</span>
+                    </div>
+                    <div class="data-chip highlight">
+                      <span class="chip-name">Incógnita</span>
+                      <span class="chip-value">g de soluto = ?</span>
+                    </div>
+                  </div>
+                </div>
+
+                <!-- 2. Fórmula -->
+                <div class="ex-step-box step-formula">
+                  <div class="ex-step-badge">
+                    <span class="badge-num">2</span>
+                    <span class="badge-text">Fórmula Aplicable</span>
+                  </div>
+                  <div class="ex-math-display">
+                    <span class="math-target">g de soluto</span>
+                    <span class="math-equals">=</span>
+                    <div class="math-fraction">
+                      <div class="math-num">% m/v × Volumen (mL)</div>
+                      <div class="math-den">100</div>
+                    </div>
+                  </div>
+                </div>
+
+                <!-- 3. Sustitución -->
+                <div class="ex-step-box step-sustitucion">
+                  <div class="ex-step-badge">
+                    <span class="badge-num">3</span>
+                    <span class="badge-text">Sustitución y Operación</span>
+                  </div>
+                  <div class="ex-math-display">
+                    <span class="math-target">g</span>
+                    <span class="math-equals">=</span>
+                    <div class="math-fraction">
+                      <div class="math-num"><span class="val-pill">5 %</span> × <span class="val-pill">250 mL</span></div>
+                      <div class="math-den">100</div>
+                    </div>
+                    <span class="math-equals">=</span>
+                    <div class="math-fraction">
+                      <div class="math-num">1,250</div>
+                      <div class="math-den">100</div>
+                    </div>
+                    <span class="math-equals">=</span>
+                    <span class="val-pill alt">12.5 g</span>
+                  </div>
+                </div>
+              </div>
+
+              <!-- Resultado -->
+              <div class="ex-final-card">
+                <div class="ex-final-header">
+                  <span class="ex-final-badge">✅ Conclusión y Acción en Laboratorio</span>
+                  <span class="ex-final-value">12.5 g de NaCl</span>
+                </div>
+                <p class="ex-final-desc">Pesar con exactitud <strong>12.5 g de NaCl</strong> en balanza analítica usando vidrio de reloj, disolver previamente en un vaso de precipitados y trasvasar a un matraz volumétrico para <strong>aforar a 250 mL</strong> con agua destilada.</p>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Ejercicio 2 -->
+        <div class="accordion-item">
+          <button class="accordion-header">
+            <span><strong>Ejercicio 2:</strong> Cálculo de Molaridad (M) de NaCl</span>
+            <span class="accordion-arrow">▼</span>
+          </button>
+          <div class="accordion-content">
+            <div class="ex-solution-flow">
+              <div class="ex-problem-card">
+                <div class="ex-problem-header">
+                  <span class="ex-icon">📌</span>
+                  <span class="ex-problem-label">Enunciado del Problema</span>
+                </div>
+                <p class="ex-problem-text">¿Cuál es la molaridad de una solución que contiene 6.3 g de NaCl en 500 mL de solución? (PM<sub>NaCl</sub> = 58.44 g/mol)</p>
+              </div>
+
+              <div class="ex-steps-grid">
+                <!-- 1. Identificar datos -->
+                <div class="ex-step-box step-datos">
+                  <div class="ex-step-badge">
+                    <span class="badge-num">1</span>
+                    <span class="badge-text">Identificar Datos</span>
+                  </div>
+                  <div class="ex-chips-wrap">
+                    <div class="data-chip">
+                      <span class="chip-name">Masa de soluto (g)</span>
+                      <span class="chip-value">6.3 g</span>
+                    </div>
+                    <div class="data-chip">
+                      <span class="chip-name">Volumen (V)</span>
+                      <span class="chip-value">500 mL = 0.5 L</span>
+                    </div>
+                    <div class="data-chip">
+                      <span class="chip-name">Peso Molecular (PM)</span>
+                      <span class="chip-value">58.44 g/mol</span>
+                    </div>
+                    <div class="data-chip highlight">
+                      <span class="chip-name">Incógnita</span>
+                      <span class="chip-value">Molaridad (M) = ?</span>
+                    </div>
+                  </div>
+                </div>
+
+                <!-- 2. Fórmula -->
+                <div class="ex-step-box step-formula">
+                  <div class="ex-step-badge">
+                    <span class="badge-num">2</span>
+                    <span class="badge-text">Fórmulas Aplicables</span>
+                  </div>
+                  <div class="ex-math-display">
+                    <span class="math-target">moles (n)</span>
+                    <span class="math-equals">=</span>
+                    <div class="math-fraction">
+                      <div class="math-num">gramos de soluto</div>
+                      <div class="math-den">PM (g/mol)</div>
+                    </div>
+                    <span style="margin: 0 0.5rem; color:#94a3b8;">y</span>
+                    <span class="math-target">M</span>
+                    <span class="math-equals">=</span>
+                    <div class="math-fraction">
+                      <div class="math-num">moles (n)</div>
+                      <div class="math-den">Volumen (L)</div>
+                    </div>
+                  </div>
+                </div>
+
+                <!-- 3. Sustitución -->
+                <div class="ex-step-box step-sustitucion">
+                  <div class="ex-step-badge">
+                    <span class="badge-num">3</span>
+                    <span class="badge-text">Sustitución y Operación</span>
+                  </div>
+                  <div class="ex-math-display">
+                    <span>1° Moles:</span>
+                    <div class="math-fraction">
+                      <div class="math-num"><span class="val-pill">6.3 g</span></div>
+                      <div class="math-den">58.44 g/mol</div>
+                    </div>
+                    <span class="math-equals">=</span>
+                    <span class="val-pill">0.1078 mol</span>
+                  </div>
+                  <div class="ex-math-display" style="margin-top:0.4rem;">
+                    <span>2° Molaridad:</span>
+                    <span class="math-target">M</span>
+                    <span class="math-equals">=</span>
+                    <div class="math-fraction">
+                      <div class="math-num"><span class="val-pill">0.1078 mol</span></div>
+                      <div class="math-den"><span class="val-pill">0.5 L</span></div>
+                    </div>
+                    <span class="math-equals">=</span>
+                    <span class="val-pill alt">0.2156 M ≈ 0.216 M</span>
+                  </div>
+                </div>
+              </div>
+
+              <div class="ex-final-card">
+                <div class="ex-final-header">
+                  <span class="ex-final-badge">✅ Conclusión y Acción en Laboratorio</span>
+                  <span class="ex-final-value">0.216 M (mol/L)</span>
+                </div>
+                <p class="ex-final-desc">La solución preparada tiene una concentración molar de <strong>0.216 M</strong> (mol/L). Cada litro de esta solución contendrá 0.216 moles de cloruro de sodio disueltos.</p>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Ejercicio 3 -->
+        <div class="accordion-item">
+          <button class="accordion-header">
+            <span><strong>Ejercicio 3:</strong> Dilución de Solución al 10% a 2%</span>
+            <span class="accordion-arrow">▼</span>
+          </button>
+          <div class="accordion-content">
+            <div class="ex-solution-flow">
+              <div class="ex-problem-card">
+                <div class="ex-problem-header">
+                  <span class="ex-icon">📌</span>
+                  <span class="ex-problem-label">Enunciado del Problema</span>
+                </div>
+                <p class="ex-problem-text">¿Qué volumen de una solución de NaCl al 10% (m/v) se necesita para preparar 100 mL de una solución al 2% (m/v)?</p>
+              </div>
+
+              <div class="ex-steps-grid">
+                <!-- 1. Identificar datos -->
+                <div class="ex-step-box step-datos">
+                  <div class="ex-step-badge">
+                    <span class="badge-num">1</span>
+                    <span class="badge-text">Identificar Datos</span>
+                  </div>
+                  <div class="ex-chips-wrap">
+                    <div class="data-chip">
+                      <span class="chip-name">Concentración Madre (C₁)</span>
+                      <span class="chip-value">10 %</span>
+                    </div>
+                    <div class="data-chip">
+                      <span class="chip-name">Concentración Final (C₂)</span>
+                      <span class="chip-value">2 %</span>
+                    </div>
+                    <div class="data-chip">
+                      <span class="chip-name">Volumen Final (V₂)</span>
+                      <span class="chip-value">100 mL</span>
+                    </div>
+                    <div class="data-chip highlight">
+                      <span class="chip-name">Incógnita</span>
+                      <span class="chip-value">Alícuota (V₁) = ?</span>
+                    </div>
+                  </div>
+                </div>
+
+                <!-- 2. Fórmula -->
+                <div class="ex-step-box step-formula">
+                  <div class="ex-step-badge">
+                    <span class="badge-num">2</span>
+                    <span class="badge-text">Fórmula de Dilución Despejada</span>
+                  </div>
+                  <div class="ex-math-display">
+                    <span class="math-target">V₁</span>
+                    <span class="math-equals">=</span>
+                    <div class="math-fraction">
+                      <div class="math-num">C₂ × V₂</div>
+                      <div class="math-den">C₁</div>
+                    </div>
+                    <span style="margin: 0 0.5rem; color:#94a3b8;">;</span>
+                    <span>V<sub>solvente</sub> = V₂ - V₁</span>
+                  </div>
+                </div>
+
+                <!-- 3. Sustitución -->
+                <div class="ex-step-box step-sustitucion">
+                  <div class="ex-step-badge">
+                    <span class="badge-num">3</span>
+                    <span class="badge-text">Sustitución y Operación</span>
+                  </div>
+                  <div class="ex-math-display">
+                    <span class="math-target">V₁</span>
+                    <span class="math-equals">=</span>
+                    <div class="math-fraction">
+                      <div class="math-num"><span class="val-pill">2 %</span> × <span class="val-pill">100 mL</span></div>
+                      <div class="math-den"><span class="val-pill">10 %</span></div>
+                    </div>
+                    <span class="math-equals">=</span>
+                    <div class="math-fraction">
+                      <div class="math-num">200</div>
+                      <div class="math-den">10</div>
+                    </div>
+                    <span class="math-equals">=</span>
+                    <span class="val-pill alt">20 mL</span>
+                  </div>
+                  <div class="ex-math-display" style="margin-top:0.4rem; font-size:0.88rem; color:#475569;">
+                    <span>Agua destilada requerida: 100 mL - 20 mL = <strong>80 mL</strong></span>
+                  </div>
+                </div>
+              </div>
+
+              <div class="ex-final-card">
+                <div class="ex-final-header">
+                  <span class="ex-final-badge">✅ Procedimiento de Preparación</span>
+                  <span class="ex-final-value">Alícuota: 20 mL</span>
+                </div>
+                <p class="ex-final-desc">Tomar una alícuota de <strong>20 mL</strong> de la solución madre al 10% con una pipeta volumétrica, transferirla a un matraz de 100 mL y <strong>aforar con 80 mL</strong> de agua destilada hasta la línea de enrase.</p>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Ejercicio 4 -->
+        <div class="accordion-item">
+          <button class="accordion-header">
+            <span><strong>Ejercicio 4:</strong> Molalidad de Glucosa en Agua</span>
+            <span class="accordion-arrow">▼</span>
+          </button>
+          <div class="accordion-content">
+            <div class="ex-solution-flow">
+              <div class="ex-problem-card">
+                <div class="ex-problem-header">
+                  <span class="ex-icon">📌</span>
+                  <span class="ex-problem-label">Enunciado del Problema</span>
+                </div>
+                <p class="ex-problem-text">Calcula la molalidad de una solución preparada con 10 g de glucosa (C₆H₁₂O₆, PM = 180.16 g/mol) en 50 g de agua.</p>
+              </div>
+
+              <div class="ex-steps-grid">
+                <!-- 1. Identificar datos -->
+                <div class="ex-step-box step-datos">
+                  <div class="ex-step-badge">
+                    <span class="badge-num">1</span>
+                    <span class="badge-text">Identificar Datos</span>
+                  </div>
+                  <div class="ex-chips-wrap">
+                    <div class="data-chip">
+                      <span class="chip-name">Soluto (Glucosa)</span>
+                      <span class="chip-value">10 g</span>
+                    </div>
+                    <div class="data-chip">
+                      <span class="chip-name">Disolvente (Agua)</span>
+                      <span class="chip-value">50 g = 0.050 kg</span>
+                    </div>
+                    <div class="data-chip">
+                      <span class="chip-name">PM Glucosa</span>
+                      <span class="chip-value">180.16 g/mol</span>
+                    </div>
+                    <div class="data-chip highlight">
+                      <span class="chip-name">Incógnita</span>
+                      <span class="chip-value">Molalidad (m) = ?</span>
+                    </div>
+                  </div>
+                </div>
+
+                <!-- 2. Fórmula -->
+                <div class="ex-step-box step-formula">
+                  <div class="ex-step-badge">
+                    <span class="badge-num">2</span>
+                    <span class="badge-text">Fórmula de Molalidad</span>
+                  </div>
+                  <div class="ex-math-display">
+                    <span class="math-target">Molalidad (m)</span>
+                    <span class="math-equals">=</span>
+                    <div class="math-fraction">
+                      <div class="math-num">moles de soluto</div>
+                      <div class="math-den">kg de disolvente</div>
+                    </div>
+                  </div>
+                </div>
+
+                <!-- 3. Sustitución -->
+                <div class="ex-step-box step-sustitucion">
+                  <div class="ex-step-badge">
+                    <span class="badge-num">3</span>
+                    <span class="badge-text">Sustitución y Operación</span>
+                  </div>
+                  <div class="ex-math-display">
+                    <span>1° Moles:</span>
+                    <div class="math-fraction">
+                      <div class="math-num"><span class="val-pill">10 g</span></div>
+                      <div class="math-den">180.16 g/mol</div>
+                    </div>
+                    <span class="math-equals">=</span>
+                    <span class="val-pill">0.0555 mol</span>
+                  </div>
+                  <div class="ex-math-display" style="margin-top:0.4rem;">
+                    <span>2° Molalidad:</span>
+                    <span class="math-target">m</span>
+                    <span class="math-equals">=</span>
+                    <div class="math-fraction">
+                      <div class="math-num"><span class="val-pill">0.0555 mol</span></div>
+                      <div class="math-den"><span class="val-pill">0.050 kg</span></div>
+                    </div>
+                    <span class="math-equals">=</span>
+                    <span class="val-pill alt">1.11 m (mol/kg)</span>
+                  </div>
+                </div>
+              </div>
+
+              <div class="ex-final-card">
+                <div class="ex-final-header">
+                  <span class="ex-final-badge">✅ Conclusión del Cálculo</span>
+                  <span class="ex-final-value">1.11 m (mol/kg)</span>
+                </div>
+                <p class="ex-final-desc">La molalidad de la solución resultante es de <strong>1.11 m</strong> (moles de soluto por kilogramo de agua destilada).</p>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Ejercicio 5 -->
+        <div class="accordion-item">
+          <button class="accordion-header">
+            <span><strong>Ejercicio 5:</strong> Conversión de % m/v a Molaridad</span>
+            <span class="accordion-arrow">▼</span>
+          </button>
+          <div class="accordion-content">
+            <div class="ex-solution-flow">
+              <div class="ex-problem-card">
+                <div class="ex-problem-header">
+                  <span class="ex-icon">📌</span>
+                  <span class="ex-problem-label">Enunciado del Problema</span>
+                </div>
+                <p class="ex-problem-text">¿Cuál es la molaridad de una solución al 8% (m/v) de glucosa (PM = 180.16 g/mol)?</p>
+              </div>
+
+              <div class="ex-steps-grid">
+                <!-- 1. Identificar datos -->
+                <div class="ex-step-box step-datos">
+                  <div class="ex-step-badge">
+                    <span class="badge-num">1</span>
+                    <span class="badge-text">Identificar Datos</span>
+                  </div>
+                  <div class="ex-chips-wrap">
+                    <div class="data-chip">
+                      <span class="chip-name">Concentración (% m/v)</span>
+                      <span class="chip-value">8 %</span>
+                    </div>
+                    <div class="data-chip">
+                      <span class="chip-name">Peso Molecular (PM)</span>
+                      <span class="chip-value">180.16 g/mol</span>
+                    </div>
+                    <div class="data-chip">
+                      <span class="chip-name">Constante</span>
+                      <span class="chip-value">10</span>
+                    </div>
+                    <div class="data-chip highlight">
+                      <span class="chip-name">Incógnita</span>
+                      <span class="chip-value">Molaridad (M) = ?</span>
+                    </div>
+                  </div>
+                </div>
+
+                <!-- 2. Fórmula -->
+                <div class="ex-step-box step-formula">
+                  <div class="ex-step-badge">
+                    <span class="badge-num">2</span>
+                    <span class="badge-text">Fórmula Rápida de Conversión</span>
+                  </div>
+                  <div class="ex-math-display">
+                    <span class="math-target">Molaridad (M)</span>
+                    <span class="math-equals">=</span>
+                    <div class="math-fraction">
+                      <div class="math-num">(% m/v) × 10</div>
+                      <div class="math-den">PM (g/mol)</div>
+                    </div>
+                  </div>
+                </div>
+
+                <!-- 3. Sustitución -->
+                <div class="ex-step-box step-sustitucion">
+                  <div class="ex-step-badge">
+                    <span class="badge-num">3</span>
+                    <span class="badge-text">Sustitución y Operación</span>
+                  </div>
+                  <div class="ex-math-display">
+                    <span class="math-target">M</span>
+                    <span class="math-equals">=</span>
+                    <div class="math-fraction">
+                      <div class="math-num"><span class="val-pill">8</span> × <span class="val-pill">10</span></div>
+                      <div class="math-den">180.16</div>
+                    </div>
+                    <span class="math-equals">=</span>
+                    <div class="math-fraction">
+                      <div class="math-num">80</div>
+                      <div class="math-den">180.16</div>
+                    </div>
+                    <span class="math-equals">=</span>
+                    <span class="val-pill alt">0.444 M</span>
+                  </div>
+                </div>
+              </div>
+
+              <div class="ex-final-card">
+                <div class="ex-final-header">
+                  <span class="ex-final-badge">✅ Conclusión del Cálculo</span>
+                  <span class="ex-final-value">0.444 M (mol/L)</span>
+                </div>
+                <p class="ex-final-desc">Una solución de glucosa preparada al 8% (m/v) equivale exactamente a una concentración molar de <strong>0.444 M</strong>.</p>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Ejercicio 6 -->
+        <div class="accordion-item">
+          <button class="accordion-header">
+            <span><strong>Ejercicio 6:</strong> Concentración en Partes por Millón (ppm)</span>
+            <span class="accordion-arrow">▼</span>
+          </button>
+          <div class="accordion-content">
+            <div class="ex-solution-flow">
+              <div class="ex-problem-card">
+                <div class="ex-problem-header">
+                  <span class="ex-icon">📌</span>
+                  <span class="ex-problem-label">Enunciado del Problema</span>
+                </div>
+                <p class="ex-problem-text">¿Cuántos mg de Calcio (Ca) hay en 1 L de una solución que contiene 50 ppm de calcio?</p>
+              </div>
+
+              <div class="ex-steps-grid">
+                <!-- 1. Identificar datos -->
+                <div class="ex-step-box step-datos">
+                  <div class="ex-step-badge">
+                    <span class="badge-num">1</span>
+                    <span class="badge-text">Identificar Datos</span>
+                  </div>
+                  <div class="ex-chips-wrap">
+                    <div class="data-chip">
+                      <span class="chip-name">Concentración (ppm)</span>
+                      <span class="chip-value">50 ppm = 50 mg/L</span>
+                    </div>
+                    <div class="data-chip">
+                      <span class="chip-name">Volumen (V)</span>
+                      <span class="chip-value">1 L</span>
+                    </div>
+                    <div class="data-chip">
+                      <span class="chip-name">Analito</span>
+                      <span class="chip-value">Calcio (Ca²⁺)</span>
+                    </div>
+                    <div class="data-chip highlight">
+                      <span class="chip-name">Incógnita</span>
+                      <span class="chip-value">mg de Ca = ?</span>
+                    </div>
+                  </div>
+                </div>
+
+                <!-- 2. Fórmula -->
+                <div class="ex-step-box step-formula">
+                  <div class="ex-step-badge">
+                    <span class="badge-num">2</span>
+                    <span class="badge-text">Fórmula para Soluciones Acuosas en PPM</span>
+                  </div>
+                  <div class="ex-math-display">
+                    <span class="math-target">mg de soluto</span>
+                    <span class="math-equals">=</span>
+                    <span>ppm (mg/L) × Volumen (L)</span>
+                  </div>
+                </div>
+
+                <!-- 3. Sustitución -->
+                <div class="ex-step-box step-sustitucion">
+                  <div class="ex-step-badge">
+                    <span class="badge-num">3</span>
+                    <span class="badge-text">Sustitución y Operación</span>
+                  </div>
+                  <div class="ex-math-display">
+                    <span class="math-target">mg</span>
+                    <span class="math-equals">=</span>
+                    <span><span class="val-pill">50 mg/L</span> × <span class="val-pill">1 L</span></span>
+                    <span class="math-equals">=</span>
+                    <span class="val-pill alt">50 mg</span>
+                  </div>
+                  <div class="ex-math-display" style="margin-top:0.4rem; font-size:0.88rem; color:#475569;">
+                    <span>Conversión a gramos: 50 mg ÷ 1000 = <strong>0.0500 g</strong></span>
+                  </div>
+                </div>
+              </div>
+
+              <div class="ex-final-card">
+                <div class="ex-final-header">
+                  <span class="ex-final-badge">✅ Conclusión del Cálculo</span>
+                  <span class="ex-final-value">50 mg (0.050 g) de Ca</span>
+                </div>
+                <p class="ex-final-desc">En 1 Litro de solución a 50 ppm de calcio se encuentran presentes exactamente <strong>50 mg (0.050 g)</strong> de iones Calcio disueltos.</p>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Ejercicio 7 (Extra A del Compendio) -->
+        <div class="accordion-item">
+          <button class="accordion-header">
+            <span><strong>Ejercicio 7 (Extra A):</strong> Masa de NaOH para Solución 0.5 M</span>
+            <span class="accordion-arrow">▼</span>
+          </button>
+          <div class="accordion-content">
+            <div class="ex-solution-flow">
+              <div class="ex-problem-card">
+                <div class="ex-problem-header">
+                  <span class="ex-icon">📌</span>
+                  <span class="ex-problem-label">Enunciado del Problema</span>
+                </div>
+                <p class="ex-problem-text">¿Cuántos gramos de NaOH se necesitan para preparar 500 mL de una solución 0.5 M? (PM<sub>NaOH</sub> = 40 g/mol)</p>
+              </div>
+
+              <div class="ex-steps-grid">
+                <!-- 1. Identificar datos -->
+                <div class="ex-step-box step-datos">
+                  <div class="ex-step-badge">
+                    <span class="badge-num">1</span>
+                    <span class="badge-text">Identificar Datos</span>
+                  </div>
+                  <div class="ex-chips-wrap">
+                    <div class="data-chip">
+                      <span class="chip-name">Molaridad (M)</span>
+                      <span class="chip-value">0.5 M (mol/L)</span>
+                    </div>
+                    <div class="data-chip">
+                      <span class="chip-name">Volumen (V)</span>
+                      <span class="chip-value">500 mL = 0.5 L</span>
+                    </div>
+                    <div class="data-chip">
+                      <span class="chip-name">PM NaOH</span>
+                      <span class="chip-value">40 g/mol</span>
+                    </div>
+                    <div class="data-chip highlight">
+                      <span class="chip-name">Incógnita</span>
+                      <span class="chip-value">g de NaOH = ?</span>
+                    </div>
+                  </div>
+                </div>
+
+                <!-- 2. Fórmula -->
+                <div class="ex-step-box step-formula">
+                  <div class="ex-step-badge">
+                    <span class="badge-num">2</span>
+                    <span class="badge-text">Fórmula de Masa a Pesar</span>
+                  </div>
+                  <div class="ex-math-display">
+                    <span class="math-target">g de soluto</span>
+                    <span class="math-equals">=</span>
+                    <span>Molaridad (M) × PM (g/mol) × Volumen (L)</span>
+                  </div>
+                </div>
+
+                <!-- 3. Sustitución -->
+                <div class="ex-step-box step-sustitucion">
+                  <div class="ex-step-badge">
+                    <span class="badge-num">3</span>
+                    <span class="badge-text">Sustitución y Operación</span>
+                  </div>
+                  <div class="ex-math-display">
+                    <span class="math-target">g</span>
+                    <span class="math-equals">=</span>
+                    <span><span class="val-pill">0.5 mol/L</span> × <span class="val-pill">40 g/mol</span> × <span class="val-pill">0.5 L</span></span>
+                    <span class="math-equals">=</span>
+                    <span class="val-pill alt">10.0 g</span>
+                  </div>
+                </div>
+              </div>
+
+              <div class="ex-final-card">
+                <div class="ex-final-header">
+                  <span class="ex-final-badge">✅ Conclusión y Acción en Laboratorio</span>
+                  <span class="ex-final-value">10.0 g de NaOH</span>
+                </div>
+                <p class="ex-final-desc">Pesar con precaución en vidrio de reloj <strong>10.0 g de NaOH</strong> en lentejas (reactivo cáustico e higroscópico), disolver previamente en vaso de precipitados y <strong>aforar a 500 mL</strong> con agua destilada fría.</p>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Ejercicio 8 (Extra B del Compendio) -->
+        <div class="accordion-item">
+          <button class="accordion-header">
+            <span><strong>Ejercicio 8 (Extra B):</strong> Volumen de Solución de HCl 0.1 M con 0.2 moles</span>
+            <span class="accordion-arrow">▼</span>
+          </button>
+          <div class="accordion-content">
+            <div class="ex-solution-flow">
+              <div class="ex-problem-card">
+                <div class="ex-problem-header">
+                  <span class="ex-icon">📌</span>
+                  <span class="ex-problem-label">Enunciado del Problema</span>
+                </div>
+                <p class="ex-problem-text">¿Cuál es el volumen de una solución de HCl 0.1 M que contiene 0.2 moles de soluto?</p>
+              </div>
+
+              <div class="ex-steps-grid">
+                <!-- 1. Identificar datos -->
+                <div class="ex-step-box step-datos">
+                  <div class="ex-step-badge">
+                    <span class="badge-num">1</span>
+                    <span class="badge-text">Identificar Datos</span>
+                  </div>
+                  <div class="ex-chips-wrap">
+                    <div class="data-chip">
+                      <span class="chip-name">Molaridad (M)</span>
+                      <span class="chip-value">0.1 M (mol/L)</span>
+                    </div>
+                    <div class="data-chip">
+                      <span class="chip-name">Moles de soluto (n)</span>
+                      <span class="chip-value">0.2 mol</span>
+                    </div>
+                    <div class="data-chip">
+                      <span class="chip-name">Soluto</span>
+                      <span class="chip-value">HCl (Ácido clorhídrico)</span>
+                    </div>
+                    <div class="data-chip highlight">
+                      <span class="chip-name">Incógnita</span>
+                      <span class="chip-value">Volumen (V) = ?</span>
+                    </div>
+                  </div>
+                </div>
+
+                <!-- 2. Fórmula -->
+                <div class="ex-step-box step-formula">
+                  <div class="ex-step-badge">
+                    <span class="badge-num">2</span>
+                    <span class="badge-text">Despeje de Volumen</span>
+                  </div>
+                  <div class="ex-math-display">
+                    <span class="math-target">Volumen (L)</span>
+                    <span class="math-equals">=</span>
+                    <div class="math-fraction">
+                      <div class="math-num">moles de soluto (n)</div>
+                      <div class="math-den">Molaridad (M)</div>
+                    </div>
+                  </div>
+                </div>
+
+                <!-- 3. Sustitución -->
+                <div class="ex-step-box step-sustitucion">
+                  <div class="ex-step-badge">
+                    <span class="badge-num">3</span>
+                    <span class="badge-text">Sustitución y Operación</span>
+                  </div>
+                  <div class="ex-math-display">
+                    <span class="math-target">V</span>
+                    <span class="math-equals">=</span>
+                    <div class="math-fraction">
+                      <div class="math-num"><span class="val-pill">0.2 mol</span></div>
+                      <div class="math-den"><span class="val-pill">0.1 mol/L</span></div>
+                    </div>
+                    <span class="math-equals">=</span>
+                    <span class="val-pill alt">2.0 Litros (2,000 mL)</span>
+                  </div>
+                </div>
+              </div>
+
+              <div class="ex-final-card">
+                <div class="ex-final-header">
+                  <span class="ex-final-badge">✅ Conclusión del Cálculo</span>
+                  <span class="ex-final-value">2.0 Litros (2,000 mL)</span>
+                </div>
+                <p class="ex-final-desc">Se requieren exactamente <strong>2.0 Litros (2,000 mL)</strong> de la solución de HCl 0.1 M para contener los 0.2 moles requeridos.</p>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Ejercicio 9 (Extra C del Compendio) -->
+        <div class="accordion-item">
+          <button class="accordion-header">
+            <span><strong>Ejercicio 9 (Extra C):</strong> Concentración % (m/v) de KCl en 250 mL</span>
+            <span class="accordion-arrow">▼</span>
+          </button>
+          <div class="accordion-content">
+            <div class="ex-solution-flow">
+              <div class="ex-problem-card">
+                <div class="ex-problem-header">
+                  <span class="ex-icon">📌</span>
+                  <span class="ex-problem-label">Enunciado del Problema</span>
+                </div>
+                <p class="ex-problem-text">¿Qué concentración en % (m/v) tiene una solución que contiene 15 g de KCl en 250 mL de solución?</p>
+              </div>
+
+              <div class="ex-steps-grid">
+                <!-- 1. Identificar datos -->
+                <div class="ex-step-box step-datos">
+                  <div class="ex-step-badge">
+                    <span class="badge-num">1</span>
+                    <span class="badge-text">Identificar Datos</span>
+                  </div>
+                  <div class="ex-chips-wrap">
+                    <div class="data-chip">
+                      <span class="chip-name">Masa de soluto (g)</span>
+                      <span class="chip-value">15 g</span>
+                    </div>
+                    <div class="data-chip">
+                      <span class="chip-name">Volumen (V)</span>
+                      <span class="chip-value">250 mL</span>
+                    </div>
+                    <div class="data-chip">
+                      <span class="chip-name">Soluto</span>
+                      <span class="chip-value">KCl (Cloruro de potasio)</span>
+                    </div>
+                    <div class="data-chip highlight">
+                      <span class="chip-name">Incógnita</span>
+                      <span class="chip-value">% m/v = ?</span>
+                    </div>
+                  </div>
+                </div>
+
+                <!-- 2. Fórmula -->
+                <div class="ex-step-box step-formula">
+                  <div class="ex-step-badge">
+                    <span class="badge-num">2</span>
+                    <span class="badge-text">Fórmula de Concentración Porcentual</span>
+                  </div>
+                  <div class="ex-math-display">
+                    <span class="math-target">% m/v</span>
+                    <span class="math-equals">=</span>
+                    <div class="math-fraction">
+                      <div class="math-num">g de soluto × 100</div>
+                      <div class="math-den">mL de solución</div>
+                    </div>
+                  </div>
+                </div>
+
+                <!-- 3. Sustitución -->
+                <div class="ex-step-box step-sustitucion">
+                  <div class="ex-step-badge">
+                    <span class="badge-num">3</span>
+                    <span class="badge-text">Sustitución y Operación</span>
+                  </div>
+                  <div class="ex-math-display">
+                    <span class="math-target">% m/v</span>
+                    <span class="math-equals">=</span>
+                    <div class="math-fraction">
+                      <div class="math-num"><span class="val-pill">15 g</span> × 100</div>
+                      <div class="math-den"><span class="val-pill">250 mL</span></div>
+                    </div>
+                    <span class="math-equals">=</span>
+                    <div class="math-fraction">
+                      <div class="math-num">1,500</div>
+                      <div class="math-den">250</div>
+                    </div>
+                    <span class="math-equals">=</span>
+                    <span class="val-pill alt">6.0 % m/v</span>
+                  </div>
+                </div>
+              </div>
+
+              <div class="ex-final-card">
+                <div class="ex-final-header">
+                  <span class="ex-final-badge">✅ Conclusión del Cálculo</span>
+                  <span class="ex-final-value">6.0 % (m/v)</span>
+                </div>
+                <p class="ex-final-desc">La concentración porcentual resultante de la solución es de <strong>6% (m/v)</strong> de KCl (contiene 6 g de KCl por cada 100 mL de solución).</p>
+              </div>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </section>
+
+  </main>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <div class="footer-container">
+      <div class="footer-brand">
+        <div class="footer-logo">🧪 Solu<span>Tips</span></div>
+        <p>Herramienta educativa creada para estudiantes de Laboratorio Clínico. Basado en fuentes académicas de la UNAM y compendio de Prepara Soluciones.</p>
+      </div>
+      <div class="footer-quote">
+        <p><strong>"¡Tú puedes!"</strong></p>
+        <small>Una buena técnica y cálculos precisos garantizan un trabajo seguro en el laboratorio.</small>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <p>&copy; SoluTips - Proyecto Prototipo Laboratorio Clínico. Desarrollado con HTML, CSS y JavaScript.</p>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
